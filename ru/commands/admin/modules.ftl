@@ -4,6 +4,7 @@ panel-modules =
     .disabled = Выкл.
     .pending-suffix =  (будет)
     .apply = Применить
+    .button-back = Назад
     .page-prev = ◀
     .page-next = ▶
     .sync-in-progress = Идет обновление команд. Подождите {$remaining} секунд до следующей синхронизации.

@@ -11,10 +11,18 @@ audit-view =
     .target = Цель: { $mention } { $name }
 
     .button-details = Детали
-    .button-older = Старее ▶
-    .button-newer = ◀ Новее
     .button-back = Назад
+    .button-search = Поиск
+    .button-expand = Развернуть список
+    .button-collapse = Свернуть список
     .button-revoke = Отменить
+
+    .reversed-note = Список развернут: сначала старые события, новые внизу.
+    .search-active = Активен поиск: `{$search}`. Нажмите «Поиск», чтобы изменить или очистить запрос.
+    .search-title = Поиск по аудиту
+    .search-label = Запрос
+    .search-placeholder = ban 612399000863375370
+    .search-note = :bulb: Ключевые слова через пробел ищутся вместе (И), через `|` - любое из них (ИЛИ). Поиск идёт по действию, именам, причине и содержимому событий; числовой запрос сверки с ID пользователя, роли, канала или события. Пустой ввод сбрасывает поиск.
 
     .revoke-title = Отмена предупреждения
     .revoke-reason-label = Причина отмены
