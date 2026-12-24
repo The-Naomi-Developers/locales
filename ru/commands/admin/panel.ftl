@@ -94,8 +94,7 @@ panel-moderation =
     .trigger-action-kick = Кик с сервера
     .trigger-action-give_roles = Выдать роли
     .trigger-action-remove_roles = Забрать роли
-    .duration-hours = ({$hours} ч.)
-    .duration-days = ({$days} дн.)
+    .duration = ({$duration})
 
     .settings-title = Настройки рейтинга
     .settings-description = Рейтинг считается только по свежим предупреждениям: варны старше указанного срока перестают влиять на счёт (сгорают), чтобы рейтинг не копился вечно.
