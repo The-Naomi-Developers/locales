@@ -1,18 +1,17 @@
+cmd-warn-name = варн
+cmd-warn-desc = Выдать предупреждение участнику с учётом рейтинга недобросовестности.
+cmd-warn-args-user = участник
+cmd-warn-args-user-desc = Кого предупредить
+cmd-warn-args-reason = причина
+cmd-warn-args-reason-desc = Причина предупреждения из списка, настроенного в админ-панели
+cmd-warn-args-note = комментарий
+cmd-warn-args-note-desc = Уточнение к причине (обязательно для некоторых причин)
+
 cmd-warn =
-    .name = варн
-    .desc = Выдать предупреждение участнику с учётом рейтинга недобросовестности.
-
-    .args-user = участник
-    .args-user-desc = Кого предупредить
-    .args-reason = причина
-    .args-reason-desc = Причина предупреждения из списка, настроенного в админ-панели
-    .args-note = комментарий
-    .args-note-desc = Уточнение к причине (обязательно для некоторых причин)
-
     .content-issued = :warning: Предупреждение выдано **{$user}**: **{$reason}**. Рейтинг недобросовестности: **{$score}**.
     .content-trigger-fired = :zap: Сработал триггер на пороге **{$threshold}**: {$actions}.
-    .content-action-timeout = таймаут на {$hours} ч.
-    .content-action-ban = бан на {$days} дн.
+    .content-action-timeout = таймаут на {$duration}
+    .content-action-ban = бан на {$duration}
     .content-action-kick = кик
     .content-action-give = выдать роль {$role}
     .content-action-remove = забрать роль {$role}
